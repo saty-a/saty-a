@@ -1,55 +1,69 @@
-<h1 align="center"> Hi, <img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" 
-         alt="Waving hand animated gif"
-         height="45"
-         width="45" /> I'm Satya Prakash</h1>
+# Hi, I'm Satya Prakash <img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" alt="" height="32" width="32" />
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=saty-a&label=Views&color=blue&style=plastic&style=for-the-badge" alt="saty-a" /> </p>
+<img src="assets/hero.svg" width="100%" alt="A Flutter widget named Satya in a code editor, next to a phone that renders it as Satya Prakash's profile screen." />
 
-# 💫 About Me :
-- 😄 Pronouns: He/His
-- 🌱 I’m currently learning more about Flutter, Android.
-- 💬 Ask me about Android, Flutter or any tech-related stuff.
-- 📫 How to reach me: Check social links below.
+I'm a software engineer in India. I build mobile apps with Flutter and native Android, and I write tools that make building them less painful.
 
-## 🌐 Socials
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sp) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/satyaprakasham)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0468A5?style=for-the-badge&logo=flutter&logoColor=white)](https://saty-a.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://linkedin.com/in/satyaprakasham) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sp)
 
-## 💻 Tech Stack
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%230095D5.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)  ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+## What I'm building
 
-## 👨🏻‍💻 Laptop in use & Favorite Terminal
-<img src="https://img.shields.io/badge/iTerm2-000000?style=for-the-badge&logo=iterm2&logoColor=white"/>
+| Project | What it does |
+| :-- | :-- |
+| **[flutter_app_size_reducer](https://github.com/saty-a/flutter_app_size_reducer)** <br> [![pub version](https://img.shields.io/pub/v/flutter_app_size_reducer?color=0468a5)](https://pub.dev/packages/flutter_app_size_reducer) [![pub points](https://img.shields.io/pub/points/flutter_app_size_reducer?color=0468a5)](https://pub.dev/packages/flutter_app_size_reducer/score) | Puts Flutter apps on a diet. Finds unused assets and dependencies, flags oversized files and compresses images. Can fail your CI build when the bloat comes back. |
+| **[flutter-dev-setup](https://github.com/saty-a/flutter-dev-setup)** | Installs Flutter and the Android toolchain with one script on Windows, macOS or Linux. No Android Studio, no admin rights. |
+| **[SpotSafe](https://github.com/saty-a/checkmywifi)** | Answers one question: is the Wi-Fi you're on secure? Runs on Android and iOS with no backend. |
+| **[E2EE-Signal](https://github.com/saty-a/E2EE-Signal)** | Shows how to add end-to-end encryption to a Flutter app with the Signal Protocol. |
+| **[Learn-Sanskrit](https://github.com/saty-a/Learn-Sanskrit)** | A native Android app for learning Sanskrit numbers, family words and phrases. |
 
-## 🎵 Music apps I use
-<img src="https://img.shields.io/badge/Spotify-1ED760?&style=for-the-badge&logo=spotify&logoColor=white"/> <img src="https://img.shields.io/badge/YouTube_Music-FF0000?style=for-the-badge&logo=youtube-music&logoColor=white"/>
+Try the first one on your own project:
 
-<!-- ## 📈 Activity Graph
-<p align="center">
-	<img src="https://activity-graph.herokuapp.com/graph?username=saty-a&theme=minimal"/>
-</p> -->
+```bash
+dart pub global activate flutter_app_size_reducer
+fasr --help
+```
 
-## 💳 Github Profile Summary Card
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saty-a&theme=vue"/>
-</p>
+## Sent upstream
 
-## 📟 GitHub Stats
-<p align="center">
-	<img width="48%" src="https://github-readme-stats.vercel.app/api?username=saty-a&show_icons=true&theme=vue" />
-	<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=saty-a&theme=vue" />
-</p>
+| Pull request | Status |
+| :-- | :-- |
+| [**flutter/flutter**: let a table cell span multiple columns](https://github.com/flutter/flutter/pull/199106) | ![status](https://img.shields.io/github/pulls/detail/state/flutter/flutter/199106?label=) |
+| [**google/flutter.widgets**: expose the keyboard dismiss behavior of scroll views](https://github.com/google/flutter.widgets/pull/547) | ![status](https://img.shields.io/github/pulls/detail/state/google/flutter.widgets/547?label=) |
+| [**otp_textfield**: fix keyboard autofill that only filled the first field](https://github.com/david-legend/otp_textfield/pull/29) | ![status](https://img.shields.io/github/pulls/detail/state/david-legend/otp_textfield/29?label=) |
 
-## ✍️Top Lang Used
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=saty-a&show_icons=true&locale=en&layout=compact" alt="saty-a" /></p>
+## My pubspec.yaml
 
-### ✍️Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=vue)
+```yaml
+name: satya_prakash
+description: Flutter and Android developer, open source enthusiast.
+
+environment:
+  location: India
+  pronouns: he/his
+  terminal: iTerm2
+
+dependencies:
+  languages: [Dart, Kotlin, Java]
+  mobile: [Flutter, Android, Gradle]
+  backend: [Firebase, Google Cloud, MySQL, SQLite]
+  tools: [Figma, Postman]
+
+dev_dependencies:
+  music: [Spotify, YouTube Music]
+
+currently_learning: more Flutter, more Android
+ask_me_about: Android, Flutter, or anything tech
+```
+
+## Commit streak
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=saty-a&theme=github-dark-blue&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=saty-a&theme=default&hide_border=true" alt="Satya's total GitHub contributions, current streak and longest streak" />
+</picture>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=saty-a&label=Profile%20Views&pretty=true)](https://visitcount.itsvg.in)
 
-<div align="center">
+If one of these repos saved you an afternoon, a ⭐ on it makes my day.
 
-### Show some ❤️ by starring some of the repositories!
-
-</div>
+![Profile views](https://komarev.com/ghpvc/?username=saty-a&label=Profile+views&color=0468a5)
