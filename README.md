@@ -8,13 +8,11 @@ I'm a software engineer in India. I build mobile apps with Flutter and native An
 
 ## What I'm building
 
-| Project | What it does |
-| :-- | :-- |
-| **[flutter_app_size_reducer](https://github.com/saty-a/flutter_app_size_reducer)** <br> [![pub version](https://img.shields.io/pub/v/flutter_app_size_reducer?color=0468a5)](https://pub.dev/packages/flutter_app_size_reducer) [![pub points](https://img.shields.io/pub/points/flutter_app_size_reducer?color=0468a5)](https://pub.dev/packages/flutter_app_size_reducer/score) | Puts Flutter apps on a diet. Finds unused assets and dependencies, flags oversized files and compresses images. Can fail your CI build when the bloat comes back. |
-| **[flutter-dev-setup](https://github.com/saty-a/flutter-dev-setup)** | Installs Flutter and the Android toolchain with one script on Windows, macOS or Linux. No Android Studio, no admin rights. |
-| **[SpotSafe](https://github.com/saty-a/checkmywifi)** | Answers one question: is the Wi-Fi you're on secure? Runs on Android and iOS with no backend. |
-| **[E2EE-Signal](https://github.com/saty-a/E2EE-Signal)** | Shows how to add end-to-end encryption to a Flutter app with the Signal Protocol. |
-| **[Learn-Sanskrit](https://github.com/saty-a/Learn-Sanskrit)** | A native Android app for learning Sanskrit numbers, family words and phrases. |
+- **[flutter_app_size_reducer](https://github.com/saty-a/flutter_app_size_reducer)** [![pub version](https://img.shields.io/pub/v/flutter_app_size_reducer?color=0468a5)](https://pub.dev/packages/flutter_app_size_reducer) [![pub points](https://img.shields.io/pub/points/flutter_app_size_reducer?color=0468a5)](https://pub.dev/packages/flutter_app_size_reducer/score)<br>Puts Flutter apps on a diet. Finds unused assets and dependencies, flags oversized files and compresses images. Can fail your CI build when the bloat comes back.
+- **[flutter-dev-setup](https://github.com/saty-a/flutter-dev-setup)**<br>Installs Flutter and the Android toolchain with one script on Windows, macOS or Linux. No Android Studio, no admin rights.
+- **[SpotSafe](https://github.com/saty-a/checkmywifi)**<br>Answers one question: is the Wi-Fi you're on secure? Runs on Android and iOS with no backend.
+- **[E2EE-Signal](https://github.com/saty-a/E2EE-Signal)**<br>Shows how to add end-to-end encryption to a Flutter app with the Signal Protocol.
+- **[Learn-Sanskrit](https://github.com/saty-a/Learn-Sanskrit)**<br>A native Android app for learning Sanskrit numbers, family words and phrases.
 
 Try the first one on your own project:
 
@@ -25,11 +23,9 @@ fasr --help
 
 ## Sent upstream
 
-| Pull request | Status |
-| :-- | :-- |
-| [**flutter/flutter**: let a table cell span multiple columns](https://github.com/flutter/flutter/pull/199106) | ![status](https://img.shields.io/github/pulls/detail/state/flutter/flutter/199106?label=) |
-| [**google/flutter.widgets**: expose the keyboard dismiss behavior of scroll views](https://github.com/google/flutter.widgets/pull/547) | ![status](https://img.shields.io/github/pulls/detail/state/google/flutter.widgets/547?label=) |
-| [**otp_textfield**: fix keyboard autofill that only filled the first field](https://github.com/david-legend/otp_textfield/pull/29) | ![status](https://img.shields.io/github/pulls/detail/state/david-legend/otp_textfield/29?label=) |
+- ![status](https://img.shields.io/github/pulls/detail/state/flutter/flutter/199106?label=) [**flutter/flutter**: let a table cell span multiple columns](https://github.com/flutter/flutter/pull/199106)
+- ![status](https://img.shields.io/github/pulls/detail/state/google/flutter.widgets/547?label=) [**google/flutter.widgets**: expose the keyboard dismiss behavior of scroll views](https://github.com/google/flutter.widgets/pull/547)
+- ![status](https://img.shields.io/github/pulls/detail/state/david-legend/otp_textfield/29?label=) [**otp_textfield**: fix keyboard autofill that only filled the first field](https://github.com/david-legend/otp_textfield/pull/29)
 
 ## My pubspec.yaml
 
