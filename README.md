@@ -25,6 +25,7 @@ fasr --help
 
 - ![status](https://img.shields.io/github/pulls/detail/state/flutter/flutter/199106?label=) [**flutter/flutter**: let a table cell span multiple columns](https://github.com/flutter/flutter/pull/199106)
 - ![status](https://img.shields.io/github/pulls/detail/state/google/flutter.widgets/547?label=) [**google/flutter.widgets**: expose the keyboard dismiss behavior of scroll views](https://github.com/google/flutter.widgets/pull/547)
+- ![status](https://img.shields.io/github/pulls/detail/state/imagekit-developer/imagekit-android/18?label=) [**imagekit-android**: move the SDK build to Android 13 and the maven-publish plugin](https://github.com/imagekit-developer/imagekit-android/commits/?author=saty-a)
 - ![status](https://img.shields.io/github/pulls/detail/state/david-legend/otp_textfield/29?label=) [**otp_textfield**: fix keyboard autofill that only filled the first field](https://github.com/david-legend/otp_textfield/pull/29)
 
 ## My pubspec.yaml
