@@ -12,7 +12,6 @@ I'm a software engineer in India. I build mobile apps with Flutter and native An
 - **[flutter-dev-setup](https://github.com/saty-a/flutter-dev-setup)**<br>Installs Flutter and the Android toolchain with one script on Windows, macOS or Linux. No Android Studio, no admin rights.
 - **[SpotSafe](https://github.com/saty-a/checkmywifi)**<br>Answers one question: is the Wi-Fi you're on secure? Runs on Android and iOS with no backend.
 - **[E2EE-Signal](https://github.com/saty-a/E2EE-Signal)**<br>Shows how to add end-to-end encryption to a Flutter app with the Signal Protocol.
-- **[Learn-Sanskrit](https://github.com/saty-a/Learn-Sanskrit)**<br>A native Android app for learning Sanskrit numbers, family words and phrases.
 
 Try the first one on your own project:
 
