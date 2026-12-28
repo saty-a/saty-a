@@ -52,7 +52,12 @@ currently_learning: more Flutter, more Android
 ask_me_about: Android, Flutter, or anything tech
 ```
 
-## Commit streak
+## Performance overlay
+
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/stats-mobile.svg" />
+  <img src="assets/stats.svg" width="100%" alt="Satya's GitHub activity over the past year: totals, contributions per week, public repos by stack and contributions by weekday." />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=saty-a&theme=github-dark-blue&hide_border=true" />
